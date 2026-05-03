@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package helloworld;
+
+//Defining the server
+service calculation {
+    rpc Factorial (ClientRequest) return (ServerReply) {}
+}
+
+message ClientRequest {
+    uint64 num = 1;
+}
+
+message ServerReply {
+    uint64 return = 1;
+}

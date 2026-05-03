@@ -1,0 +1,20 @@
+[package]
+authors = ["Marcelo Zamith  <zamith.mnarcelo@gmail.com>"]
+name = "grpc-cs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tonic = "0.12"
+prost = "0.13"
+tokio = { version = "1", features = ["full"] }
+clap = { version = "4.5.40", features = ["derive", "cargo"] }
+
+
+[build-dependencies]
+tonic-build = "0.12"
+
+[profile.release]
+opt-level = 3
+lto = true
+panic = "abort"

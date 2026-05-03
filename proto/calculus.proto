@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package calculus;
+
+//Defining the server
+service Methods {
+    rpc Factorial (FactRequest) returns (FactReply) {}
+}
+
+message FactRequest {
+    uint64 num = 1;
+}
+
+message FactReply {
+    uint64 value = 1;
+}
